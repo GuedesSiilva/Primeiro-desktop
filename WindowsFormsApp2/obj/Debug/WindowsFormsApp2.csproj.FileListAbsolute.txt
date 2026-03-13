@@ -1,0 +1,16 @@
+C:\Users\Davi Guedes\Documents\Competidor\Desktop\Introdução\WindowsFormsApp2\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.csproj.AssemblyReference.cache
+C:\Users\Davi Guedes\Documents\Competidor\Desktop\Introdução\WindowsFormsApp2\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Form1.resources
+C:\Users\Davi Guedes\Documents\Competidor\Desktop\Introdução\WindowsFormsApp2\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Form2.resources
+C:\Users\Davi Guedes\Documents\Competidor\Desktop\Introdução\WindowsFormsApp2\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Properties.Resources.resources
+C:\Users\Davi Guedes\Documents\Competidor\Desktop\Introdução\WindowsFormsApp2\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.csproj.GenerateResource.cache
+C:\Users\Davi Guedes\Documents\Competidor\Desktop\Introdução\WindowsFormsApp2\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.csproj.CoreCompileInputs.cache
+C:\Users\Davi Guedes\Documents\Competidor\Desktop\Introdução\WindowsFormsApp2\WindowsFormsApp2\bin\Debug\WindowsFormsApp2.exe.config
+C:\Users\Davi Guedes\Documents\Competidor\Desktop\Introdução\WindowsFormsApp2\WindowsFormsApp2\bin\Debug\WindowsFormsApp2.exe
+C:\Users\Davi Guedes\Documents\Competidor\Desktop\Introdução\WindowsFormsApp2\WindowsFormsApp2\bin\Debug\WindowsFormsApp2.pdb
+C:\Users\Davi Guedes\Documents\Competidor\Desktop\Introdução\WindowsFormsApp2\WindowsFormsApp2\bin\Debug\EntityFramework.dll
+C:\Users\Davi Guedes\Documents\Competidor\Desktop\Introdução\WindowsFormsApp2\WindowsFormsApp2\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Davi Guedes\Documents\Competidor\Desktop\Introdução\WindowsFormsApp2\WindowsFormsApp2\bin\Debug\EntityFramework.xml
+C:\Users\Davi Guedes\Documents\Competidor\Desktop\Introdução\WindowsFormsApp2\WindowsFormsApp2\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Davi Guedes\Documents\Competidor\Desktop\Introdução\WindowsFormsApp2\WindowsFormsApp2\obj\Debug\WindowsF.EA766B00.Up2Date
+C:\Users\Davi Guedes\Documents\Competidor\Desktop\Introdução\WindowsFormsApp2\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.exe
+C:\Users\Davi Guedes\Documents\Competidor\Desktop\Introdução\WindowsFormsApp2\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.pdb
